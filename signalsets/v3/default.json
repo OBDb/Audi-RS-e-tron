@@ -37,7 +37,7 @@
   ]},
 { "hdr": "710", "rax": "77A", "cmd": {"22": "2A0C"}, "freq": 5, "dbgfilter": { "to": 2021, "from": 2024 },
   "signals": [
-    {"id": "RSET_SSB_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "12V battery state of charge"}
+    {"id": "RSET_SSB_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "12V battery state of charge", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "2A0D"}, "freq": 1,
   "signals": [
