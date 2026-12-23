@@ -476,7 +476,7 @@
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "260A"}, "freq": 5, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
-    {"id": "RSET_AAT_CABIN", "path": "Climate", "fmt": { "len": 8, "max": 77.5, "min": -50, "div": 2, "add": -50, "unit": "celsius" }, "name": "Outside temperature, from cabin sensor"}
+    {"id": "RSET_AAT_CABIN", "path": "Climate", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Outside temperature, from cabin sensor"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "din": "03", "cmd": {"22": "260C"}, "freq": 5, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
@@ -2113,7 +2113,7 @@
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "028C"}, "freq": 0.25, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
-    {"id": "RSET_SOC_DISP", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 20.4, "div": 46, "add": -6.4, "unit": "percent" }, "name": "Displayed state of charge"}
+    {"id": "RSET_SOC_DISP", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Displayed state of charge"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1E0E"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
